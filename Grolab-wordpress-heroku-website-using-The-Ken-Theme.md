@@ -34,3 +34,28 @@ This [website](http://blog-grolab.herokuapp.com/) is a wordpress(version 4.1.1) 
 You can also go to your heroku account click on app/settings click on config vars and add them that way as well. 
     2. Deploy the app! <code>git push heroku production:master</code>
 7. Install wordpress sign in activate Ken and activate all the plugins. (There may be some funny text on the homepage after the visual composer plugin is activated which comes with The Ken Theme. See problems/solutions below.)
+
+<h4>Setup AWS - S3 to store images on heroku</h4>
+1. [Setup AWS account.](https://aws.amazon.com/)
+2. Log In from AWS services dashboard select Identity & Access Management to create a user.
+3. Click on Users then click on Create New User in input type nameofapp click create to generate special keys and save the keys keep in safe place on your computer for later. they will only appear once after create.(IMPORTANT DO NOT PUSH THESE KEYS TO A REPO IT IS AN EXPENSIVE MISTAKE)
+4. Go to services dashboard click S3 and create a bucket. Name it and select US Standard region click create.
+5. Make sure all permissions are checked and saved.
+6. Back to dashboard go into IAM user account to attach special policy to user. Click on the user created. Click on policies then click on Create Policy then click on Copy an AWS Managed Policy then click on AdministratorAccess and edit it with this code <blockquote>{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": "s3:*",
+            "Resource": [
+                "arn:aws:s3:::BUCKETNAME",
+                "arn:aws:s3:::BUCKETNAME/*"
+            ]
+        },
+        {
+            "Effect": "Allow",
+            "Action": "s3:ListAllMyBuckets",
+            "Resource": "arn:aws:s3:::*"
+        }
+    ]
+} </blockquote> 
