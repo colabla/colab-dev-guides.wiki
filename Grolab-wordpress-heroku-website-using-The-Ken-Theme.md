@@ -24,8 +24,8 @@ This [website](http://blog-grolab.herokuapp.com/) is a wordpress(version 4.1.1) 
 4. Add Ken Theme folder to wp-content/themes
 5. Sign In go to dashboard activate The Ken Theme install required plugins.(Envato toolkit and Visual Composer)
 6. Back to mhoofman/wordpress-heroku readme steps
-   1. Configure Wordpress keys to heroku. example 
-  ```js 
+   1. Configure Wordpress keys to heroku. example: 
+  ``` 
   heroku config:set AUTH_KEY='put your unique phrase here' \
   SECURE_AUTH_KEY='put your unique phrase here' \
   LOGGED_IN_KEY='put your unique phrase here' \
