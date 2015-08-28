@@ -15,3 +15,6 @@ Prior to beginning this project, I read MEAN Web Development by Amos Haviv. I ca
 
 #Setster API
 AgePath v1 makes heavy use of Setster. You can check out the docs [here](http://www.setster.com/api/docs/). To login, the username is "apidocs" (no quotes) and password is "ap1d0cs" (those are numbers 1 and 0 instead of 'i' and 'o' respectively). Each Company on Setster has many Locations (each with its own id). Each Location has and belongs to many Services (each with its own id). For each Service available at a Location, there are many Availabilities, which you can get for either a specific day or week. The documentation goes into further detail and you will want to be familiar with the responses you get for the different endpoints so you can leverage Setster in an efficient manner. If you have any questions feel free to talk with Stavo as he is in touch with the Setster team.
+
+##Other things I learned during AgePath
+- the .rc files that you see (.bowerrc, .jshintrc, etc...) provide **run commands** that get executed when the corresponding task runs. So, trick these files out to do what you want/need them to do.
