@@ -13,10 +13,10 @@ This [website](http://blog-grolab.herokuapp.com/) is a wordpress(version 4.1.1) 
 1. Clone [mhoofman/wordpress-heroku](https://github.com/mhoofman/wordpress-heroku)
 2. Follow steps in mhoofman/wordpress-heroku readme(in short as follow)
     1. <code>heroku create your-app-name</code>
-    2.     heroku addons:create heroku-postgresql (free version)
-    3.     heroku pg:promote (add the instance after the word Creating from step 2 HEROKU_POSTGRESQL_INSTANCE)
-    4.     heroku addons:create sendgrid:starter
-    5.     git checkout -b production 
+    2. <code>heroku addons:create heroku-postgresql</code> (free version)
+    3. <code>heroku pg:promote</code> (add the instance after the word Creating from step 2 HEROKU_POSTGRESQL_INSTANCE)
+    4. <code>heroku addons:create sendgrid:starter</code>
+    5. <code>git checkout -b production</code> 
     6. Go here to get special wordpress keys and copy and paste the whole block to your wp-config-sample.php file over the empty block. Now stop deploy process and install theme plugins locally. 
 1. [Setup DB to install wordpress locally.](https://github.com/mhoofman/wordpress-heroku/wiki/Setting-Up-a-Local-Environment-on-Mac-OS-X) 
 2. Add Ken Theme folder to wp-content/themes
