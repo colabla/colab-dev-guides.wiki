@@ -46,7 +46,7 @@ You can also go to your heroku account click on app/settings click on config var
 4. Go to services dashboard click S3 and create a bucket. Name it and select US Standard region click create.
 5. Make sure all permissions are checked and saved.
 6. Back to dashboard go into IAM user account to attach special policy to user. Click on the user created. Click on policies then click on Create Policy then click on Copy an AWS Managed Policy then click on AdministratorAccess and edit it with this code:
-    ```js
+```js
     {
     "Version": "2012-10-17",
     "Statement": [
@@ -65,8 +65,9 @@ You can also go to your heroku account click on app/settings click on config var
         }
        ]
     } 
-    ```
+```
 Click Create Policy. Then attach it to the User Permissions.
+
 7. Store your AWS KEYS in your heroku account by going to the app/settings config vars click edit and name and insert keys. example use <code>AWS_ACCESS_KEY_ID</code> and <code>AWS_SECRET_ACCESS_KEY</code> this will be called from your wp-config.php file in your app so the variables should be named the same. This is the safe way to store keys don't put in your code.
 8. After thats configured navigate to AWS settings in your wordpress dashboard and it should list your bucket. Select and save. Now Images uploaded to your wordpress website should go to your bucket. Check your bucket to be sure photos are being stored there after you upload an image. If not something went wrong in config process. 
 
