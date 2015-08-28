@@ -14,17 +14,17 @@ This [website](http://blog-grolab.herokuapp.com/) is a wordpress(version 4.1.1) 
 ### Setup 
 1. Clone [mhoofman/wordpress-heroku](https://github.com/mhoofman/wordpress-heroku)
 2. Create/Log In to a Heroku account and Follow steps in mhoofman/wordpress-heroku readme(in short as follow)
-    1. <code>heroku create your-app-name</code>
-    2. <code>heroku addons:create heroku-postgresql</code> (free version)
-    3. <code>heroku pg:promote HEROKU_POSTGRESQL_INSTANCE</code> (the heroku-pg-instance is found after the word Creating... from step 2)
-    4. <code>heroku addons:create sendgrid:starter</code>
-    5. <code>git checkout -b production</code> (you will push to deploy from this branch but not yet)
-    6. Go [here](https://api.wordpress.org/secret-key/1.1/salt/) to get special wordpress keys and copy and paste the whole block to your <code>wp-config-sample.php</code> file over the empty block. Now stop deploy process and install theme plugins locally. 
+    * <code>heroku create your-app-name</code>
+    * <code>heroku addons:create heroku-postgresql</code> (free version)
+    * <code>heroku pg:promote HEROKU_POSTGRESQL_INSTANCE</code> (the heroku-pg-instance is found after the word Creating... from step 2)
+    * <code>heroku addons:create sendgrid:starter</code>
+    * <code>git checkout -b production</code> (you will push to deploy from this branch but not yet)
+    * Go [here](https://api.wordpress.org/secret-key/1.1/salt/) to get special wordpress keys and copy and paste the whole block to your <code>wp-config-sample.php</code> file over the empty block. Now stop deploy process and install theme plugins locally. 
 3. [Setup DB to install wordpress locally.](https://github.com/mhoofman/wordpress-heroku/wiki/Setting-Up-a-Local-Environment-on-Mac-OS-X) 
 4. Add Ken Theme folder to wp-content/themes
 5. Sign In go to dashboard activate The Ken Theme install required plugins.(Envato toolkit and Visual Composer)
 6. Back to mhoofman/wordpress-heroku readme steps
-   1. Configure Wordpress keys to heroku. example: 
+   * Configure Wordpress keys to heroku. example: 
   ``` 
   heroku config:set AUTH_KEY='put your unique phrase here' \
   SECURE_AUTH_KEY='put your unique phrase here' \
@@ -37,7 +37,7 @@ This [website](http://blog-grolab.herokuapp.com/) is a wordpress(version 4.1.1) 
   ```
 You can also go to your heroku account click on app/settings click on config vars and add them that way as well. 
 
-    2. Deploy the app! <code>git push heroku production:master</code>
+    * Deploy the app! <code>git push heroku production:master</code>
 7. Install wordpress sign in activate Ken and activate all the plugins. (There may be some funny text on the homepage after the visual composer plugin is activated which comes with The Ken Theme. See problems/solutions below.)
 
 <h4>Setup AWS - S3 to store images on heroku</h4>
@@ -67,9 +67,9 @@ You can also go to your heroku account click on app/settings click on config var
       ]
    } 
 ```
-7. Click Create Policy. Then attach it to the User Permissions.
-8. Store your AWS KEYS in your heroku account by going to the app/settings config vars click edit and name and insert keys. example use <code>AWS_ACCESS_KEY_ID</code> and <code>AWS_SECRET_ACCESS_KEY</code> this will be called from your <code>wp-config.php</code> file in your app so the variables should be named the same. This is the safe way to store keys don't put in your code.
-9. After thats configured navigate to AWS settings in your wordpress dashboard and it should list your bucket. Select and save. Now Images uploaded to your wordpress website should go to your bucket. Check your bucket to be sure photos are being stored there after you upload an image. If not something went wrong in config process. 
+###### 7. Click Create Policy. Then attach it to the User Permissions.
+###### 8. Store your AWS KEYS in your heroku account by going to the app/settings config vars click edit and name and insert keys. example use <code>AWS_ACCESS_KEY_ID</code> and <code>AWS_SECRET_ACCESS_KEY</code> this will be called from your <code>wp-config.php</code> file in your app so the variables should be named the same. This is the safe way to store keys don't put in your code.
+###### 9. After thats configured navigate to AWS settings in your wordpress dashboard and it should list your bucket. Select and save. Now Images uploaded to your wordpress website should go to your bucket. Check your bucket to be sure photos are being stored there after you upload an image. If not something went wrong in config process. 
 
 <h4>Setup Sendgrid to send emails from wordpress on heroku</h4>
 1. When you addon sendgrid in deployment process it automatically saves your sengrid username password in app/settings config vars.
@@ -85,15 +85,16 @@ These steps above will get you a pretty nice wordpress site with about 10MB of f
 I had to deploy trial and error about 4 times before getting the best result. After trying to upgrade the latest wp things went bad. [mhoofman/wordpress-heroku](https://github.com/mhoofman/wordpress-heroku) suggests in his repo that upgrading wp is simple, but I did not find it so and I would not try upgrading. The Ken is not compatible with latest version of wp. 
 
 I mentioned earlier above that you may get some funny text on homepage after activating visual composer plugin which comes with the Ken Theme. The fix for this issue is that heroku does not include the mbstring extension which is needed to run code located within the Ken Theme. I had to manually install this extension by creating a composer.json file in the root of the app directory. The Steps as follow...
- 
-1. I required the mbstring extension in the <code>composer.json</code> file 
-    ``js
-    {
-      "require": {
-  	    "ext-mbstring": "*"
-	    }
-    }
-    ``
+
+```js
+{
+  "require": {
+            "ext-mbstring": "*"
+	     }
+}
+``` 
+
+1. I required the mbstring extension in the <code>composer.json</code> file: 
 2. run composer update (this will create the composer lock file make sure you are on production branch)
 3. <code>git push heroku production:master</code> 
 Funny text should go away and homepage should load properly now. [This is my reference for the fix.](https://coderwall.com/p/deyqua/how-to-use-mbstring-on-heroku-php) 
