@@ -87,13 +87,13 @@ I had to deploy trial and error about 4 times before getting the best result. Af
 I mentioned earlier above that you may get some funny text on homepage after activating visual composer plugin which comes with the Ken Theme. The fix for this issue is that heroku does not include the mbstring extension which is needed to run code located within the Ken Theme. I had to manually install this extension by creating a composer.json file in the root of the app directory. The Steps as follow...
  
 1. I required the mbstring extension in the <code>composer.json</code> file 
-```js
-{
-  "require": {
-  	"ext-mbstring": "*"
-	}
-}
-```
+    ``js
+    {
+      "require": {
+  	    "ext-mbstring": "*"
+	    }
+    }
+    ``
 2. run composer update (this will create the composer lock file make sure you are on production branch)
 3. <code>git push heroku production:master</code> 
 Funny text should go away and homepage should load properly now. [This is my reference for the fix.](https://coderwall.com/p/deyqua/how-to-use-mbstring-on-heroku-php) 
