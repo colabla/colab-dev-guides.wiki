@@ -92,4 +92,4 @@ Here are some other wp-heroku repos that help users deploy wordpress to heroku.
 https://ksylvest.com/posts/2014-05-02/deploying-wordpress-to-heroku
 https://github.com/xyu/heroku-wp
 
-I chose to use the mhoofman/wordpress-heroku setup because it seemed to be the quickest easiest setup that I could understand and it uses the a local environment with MAMP that I am familiar with. 
+I chose to use the mhoofman/wordpress-heroku setup because it seemed to be the quickest easiest setup that I could understand and it uses a local environment setup with MAMP. 
