@@ -65,8 +65,30 @@ Click Create Policy. Then attach it to the User Permissions.
 
 <h4>Setup Sendgrid to send emails from wordpress on heroku</h4>
 1. When you addon sendgrid in deployment process it automatically saves your sengrid username password in app/settings config vars.
-2. Simply copy those sengrid vars and navigate to Sendgrid in wordpress dashboard and paste them in the username password inputs there and save.
+2. Simply copy those sendgrid vars and navigate to Sendgrid in wordpress dashboard and paste them in the username password inputs there and save.
 3. Click test email and it will send an email to the address you installed wp with. If successful sendgrid config went well.
 
 These steps above will get you a pretty nice wordpress site with about 10MB of free data to use. This process itself without much additions takes up about 7.5MB. Avoid uploading templates from Ken Theme as it will max out the data quickly. Just keep it simple or you can pay for more data. 
 
+
+***
+
+###Problems/Solutions
+I had to deploy trial and error about 4 times before getting the best result. After trying to upgrade the latest wp things went bad. [mhoofman/wordpress-heroku](https://github.com/mhoofman/wordpress-heroku) suggests in his repo that upgrading wp is simple, but I did not find it so and I would not try upgrading. The Ken is not compatible with latest version of wp. 
+
+I mentioned earlier above that you may get some funny text on homepage after activating visual composer plugin which comes with the Ken Theme. The fix for this issue is that heroku does not include the mbstring extension which is needed to run code located within the Ken Theme. I had to manually install this extension by creating a composer.json file in the root of the app directory. The Steps as follow... 
+1. Then I required the mbstring extension in the composer.json file <code>{
+  "require": {
+  	"ext-mbstring": "*"
+	}
+}</code>
+2. run composer update (this will create the composer lock file make sure you are on production branch)
+3. <code>git push heroku production:master</code> 
+Funny text should go away and homepage should load properly now. [This is my reference for the fix.](https://coderwall.com/p/deyqua/how-to-use-mbstring-on-heroku-php) 
+
+###Refs
+Here are some other wp-heroku repos that help users deploy wordpress to heroku.
+https://ksylvest.com/posts/2014-05-02/deploying-wordpress-to-heroku
+https://github.com/xyu/heroku-wp
+
+I chose to use the mhoofman/wordpress-heroku setup because it seemed to be the quickest easiest setup that I could understand and it uses the a local environment with MAMP that I am familiar with. 
