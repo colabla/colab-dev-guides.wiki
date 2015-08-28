@@ -13,7 +13,7 @@ This [website](http://blog-grolab.herokuapp.com/) is a wordpress(version 4.1.1) 
 
 ### Setup 
 1. Clone [mhoofman/wordpress-heroku](https://github.com/mhoofman/wordpress-heroku)
-2. Follow steps in mhoofman/wordpress-heroku readme(in short as follow)
+2. Create/Log In to a Heroku account and Follow steps in mhoofman/wordpress-heroku readme(in short as follow)
     1. <code>heroku create your-app-name</code>
     2. <code>heroku addons:create heroku-postgresql</code> (free version)
     3. <code>heroku pg:promote HEROKU_POSTGRESQL_INSTANCE</code> (the heroku-pg-instance is found after the word Creating... from step 2)
