@@ -8,6 +8,8 @@ This [website](http://blog-grolab.herokuapp.com/) is a wordpress(version 4.1.1) 
 * [mhoofman/wordpress-heroku](https://github.com/mhoofman/wordpress-heroku) 
 * AWS S3 (to store images see Setup below)
 * Sendgrid (to send emails from heroku see Setup below)
+* Wordpress
+* Heroku
 
 ### Setup 
 1. Clone [mhoofman/wordpress-heroku](https://github.com/mhoofman/wordpress-heroku)
