@@ -36,6 +36,7 @@ This [website](http://blog-grolab.herokuapp.com/) is a wordpress(version 4.1.1) 
   NONCE_SALT='put your unique phrase here'
   ```
 You can also go to your heroku account click on app/settings click on config vars and add them that way as well. 
+
     2. Deploy the app! <code>git push heroku production:master</code>
 7. Install wordpress sign in activate Ken and activate all the plugins. (There may be some funny text on the homepage after the visual composer plugin is activated which comes with The Ken Theme. See problems/solutions below.)
 
