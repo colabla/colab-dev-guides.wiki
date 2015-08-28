@@ -19,7 +19,7 @@ This [website](http://blog-grolab.herokuapp.com/) is a wordpress(version 4.1.1) 
     3. <code>heroku pg:promote HEROKU_POSTGRESQL_INSTANCE</code> (the heroku-pg-instance is found after the word Creating... from step 2)
     4. <code>heroku addons:create sendgrid:starter</code>
     5. <code>git checkout -b production</code> (you will push to deploy from this branch but not yet)
-    6. Go here to get special wordpress keys and copy and paste the whole block to your wp-config-sample.php file over the empty block. Now stop deploy process and install theme plugins locally. 
+    6. Go [here](https://api.wordpress.org/secret-key/1.1/salt/) to get special wordpress keys and copy and paste the whole block to your wp-config-sample.php file over the empty block. Now stop deploy process and install theme plugins locally. 
 3. [Setup DB to install wordpress locally.](https://github.com/mhoofman/wordpress-heroku/wiki/Setting-Up-a-Local-Environment-on-Mac-OS-X) 
 4. Add Ken Theme folder to wp-content/themes
 5. Sign In go to dashboard activate The Ken Theme install required plugins.(Envato toolkit and Visual Composer)
