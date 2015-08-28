@@ -5,7 +5,7 @@
 - **lodash** Functional Programming and other good things. Required for some of the bigger dependencies.
 - **moment.js** Very helpful & easy-to-use library for working with dates & times.
 
-- **Angular Google Maps ([link](https://angular-ui.github.io/angular-google-maps/#!/))** For better control over Google Maps
+- **Angular Google Maps ([link](https://angular-ui.github.io/angular-google-maps/#!/))** For better control over Google Maps (I LOVE this tool and encourage any dev using Angular to check it out)
 - **Bootstrap CSS** (no JavaScript yet) for pretty styling. Coming soon: custom Bootstrap Theme for Agepath?
 - **Angular Bootstrap Calendar ([link](https://github.com/mattlewis92/angular-bootstrap-calendar))** for manipulating a calendar in apps that use AngularJS and Bootstrap, no JQuery required! You can edit your .bowerrc to remove the JQuery dependency that comes with Bootstrap
 - **Angular UI Router**
