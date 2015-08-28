@@ -14,10 +14,20 @@ This [website](http://blog-grolab.herokuapp.com/) is a wordpress(version 4.1.1) 
 2. Follow steps in mhoofman/wordpress-heroku readme(in short as follow)
     1. <code>heroku create your-app-name</code>
     2. <code>heroku addons:create heroku-postgresql</code> (free version)
-    3. <code>heroku pg:promote</code> (add the instance after the word Creating from step 2 HEROKU_POSTGRESQL_INSTANCE)
+    3. <code>heroku pg:promote HEROKU_POSTGRESQL_INSTANCE</code> (the heroku-pg-instance is found after the word Creating... from step 2)
     4. <code>heroku addons:create sendgrid:starter</code>
-    5. <code>git checkout -b production</code> 
+    5. <code>git checkout -b production</code> (you will push to deploy from this branch but not yet)
     6. Go here to get special wordpress keys and copy and paste the whole block to your wp-config-sample.php file over the empty block. Now stop deploy process and install theme plugins locally. 
 1. [Setup DB to install wordpress locally.](https://github.com/mhoofman/wordpress-heroku/wiki/Setting-Up-a-Local-Environment-on-Mac-OS-X) 
 2. Add Ken Theme folder to wp-content/themes
-3. 
+3. Sign In go to dashboard activate The Ken Theme install required plugins.
+4. Back to mhoofman/wordpress-heroku readme steps
+   1. Configure Wordpress keys to heroku. example <code>heroku config:set AUTH_KEY='put your unique phrase here' \
+  SECURE_AUTH_KEY='put your unique phrase here' \
+  LOGGED_IN_KEY='put your unique phrase here' \
+  NONCE_KEY='put your unique phrase here' \
+  AUTH_SALT='put your unique phrase here' \
+  SECURE_AUTH_SALT='put your unique phrase here' \
+  LOGGED_IN_SALT='put your unique phrase here' \
+  NONCE_SALT='put your unique phrase here'</code>
+You can also go to your heroku account click on app/settings click on config vars and add them that way as well. 
