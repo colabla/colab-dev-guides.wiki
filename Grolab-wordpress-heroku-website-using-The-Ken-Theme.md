@@ -76,8 +76,9 @@ These steps above will get you a pretty nice wordpress site with about 10MB of f
 ###Problems/Solutions
 I had to deploy trial and error about 4 times before getting the best result. After trying to upgrade the latest wp things went bad. [mhoofman/wordpress-heroku](https://github.com/mhoofman/wordpress-heroku) suggests in his repo that upgrading wp is simple, but I did not find it so and I would not try upgrading. The Ken is not compatible with latest version of wp. 
 
-I mentioned earlier above that you may get some funny text on homepage after activating visual composer plugin which comes with the Ken Theme. The fix for this issue is that heroku does not include the mbstring extension which is needed to run code located within the Ken Theme. I had to manually install this extension by creating a composer.json file in the root of the app directory. The Steps as follow... 
-1. Then I required the mbstring extension in the composer.json file <code>{
+I mentioned earlier above that you may get some funny text on homepage after activating visual composer plugin which comes with the Ken Theme. The fix for this issue is that heroku does not include the mbstring extension which is needed to run code located within the Ken Theme. I had to manually install this extension by creating a composer.json file in the root of the app directory. The Steps as follow...
+ 
+1. I required the mbstring extension in the composer.json file <code>{
   "require": {
   	"ext-mbstring": "*"
 	}
