@@ -25,7 +25,8 @@ This [website](http://blog-grolab.herokuapp.com/) is a wordpress(version 4.1.1) 
 5. Sign In go to dashboard activate The Ken Theme install required plugins.(Envato toolkit and Visual Composer)
 6. Back to mhoofman/wordpress-heroku readme steps
    1. Configure Wordpress keys to heroku. example 
-  ```js heroku config:set AUTH_KEY='put your unique phrase here' \
+  ```js 
+  heroku config:set AUTH_KEY='put your unique phrase here' \
   SECURE_AUTH_KEY='put your unique phrase here' \
   LOGGED_IN_KEY='put your unique phrase here' \
   NONCE_KEY='put your unique phrase here' \
@@ -33,7 +34,7 @@ This [website](http://blog-grolab.herokuapp.com/) is a wordpress(version 4.1.1) 
   SECURE_AUTH_SALT='put your unique phrase here' \
   LOGGED_IN_SALT='put your unique phrase here' \
   NONCE_SALT='put your unique phrase here'
-```
+  ```
 You can also go to your heroku account click on app/settings click on config vars and add them that way as well. 
     2. Deploy the app! <code>git push heroku production:master</code>
 7. Install wordpress sign in activate Ken and activate all the plugins. (There may be some funny text on the homepage after the visual composer plugin is activated which comes with The Ken Theme. See problems/solutions below.)
