@@ -95,7 +95,7 @@ I mentioned earlier above that you may get some funny text on homepage after act
 ``` 
 
 1. I required the mbstring extension in the <code>composer.json</code> file: 
-2. run composer update (this will create the composer lock file make sure you are on production branch)
+2. run <code>composer update</code> (this will create the composer lock file make sure you are on production branch)
 3. <code>git push heroku production:master</code> 
 Funny text should go away and homepage should load properly now. [This is my reference for the fix.](https://coderwall.com/p/deyqua/how-to-use-mbstring-on-heroku-php) 
 
