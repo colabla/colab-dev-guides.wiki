@@ -1,10 +1,6 @@
 ##Welcome to the colab-dev-guides wiki!
 
 
-###### *[Agepath ](https://github.com/colabla/colab-dev-guides/wiki/Agepath)
-
-###### *[Agepath ](https://github.com/colabla/colab-dev-guides/wiki/Agepath)
-
-###### *[Agepath ](https://github.com/colabla/colab-dev-guides/wiki/Agepath)
-
-###### *[Agepath ](https://github.com/colabla/colab-dev-guides/wiki/Agepath)
+*  [Agepath ](https://github.com/colabla/colab-dev-guides/wiki/Agepath) - Angular.js 
+*  [Pop Quiz ](https://github.com/colabla/colab-dev-guides/wiki/PopQuiz) - Angular.js - MongoDB
+*  [Grolab Blog ](https://github.com/colabla/colab-dev-guides/wiki/Grolab-wordpress-heroku-website-using-The-Ken-Theme) - Wordpress - Heroku - PostgreSQL
