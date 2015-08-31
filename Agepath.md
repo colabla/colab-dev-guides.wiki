@@ -8,7 +8,7 @@
 - **Angular Google Maps ([link](https://angular-ui.github.io/angular-google-maps/#!/))** For better control over Google Maps (I LOVE this tool and encourage any dev using Angular to check it out)
 - **Bootstrap CSS** (no JavaScript yet) for pretty styling. Coming soon: custom Bootstrap Theme for Agepath?
 - **Angular Bootstrap Calendar ([link](https://github.com/mattlewis92/angular-bootstrap-calendar))** for manipulating a calendar in apps that use AngularJS and Bootstrap, no JQuery required (unlike ui-calendar...)! You can edit your .bowerrc to remove the JQuery dependency that comes with Bootstrap (this is one of a few bugs in this dependency but I think it shows some promise for the future)
-- **Mocha** for unit testing!
+- **Mocha** for unit and CRUD testing!
 - **Karma** for client-side testing (more to come)
 - **Protractor, PhantomJS** for e2e testing (more to come)
 - **Angular UI Router**
@@ -16,8 +16,11 @@
 #About Vertical Folder Structure
 Prior to beginning this project, I read MEAN Web Development by Amos Haviv. I can share my login info for the eBook if you are interested. In Chapter 3 there is a great section that explains Vertical Folder Structure. The vertical folder structure places all of your features in a modules folder at root. Each feature folder has a client folder and server folder. Each of these folders contains all of the [client, server]-side files for that feature. It comes in handy when working on one feature in isolation because all of your front-end and back-end code for that feature is in its own folder. The most confusing thing to me about Vertical Folder Structure is pattern-matching your paths in Gulp.
 
+There is one other slightly confusing thing: how do you locate your models? Generally (with the exception of "core"), a folder in the "modules" folder will be named after either a model or a socket. This is how one can find all of the models for the project. In addition, requiring a model in a different folder (for example, requiring use of the User model in your "articles" folder) is as simple as mongoose.model("Name-of-model").
+
 #Mocha Testing
 
+Mocha is used to test your server-side code. Generally, this will be used for unit testing your models (making sure that models save only when required fields are filled, fields with restricted values only use permitted values, fields that should be unique across all instances are in fact unique). It can also be used to test the CRUD of a model (can the model be appropriately/successfully created, viewed, updated, deleted according to specs?). I have attached the 'test' task to Gulp so that you are constantly running your tests.
 
 #Setster API
 AgePath v1 makes heavy use of Setster. You can check out the docs [here](http://www.setster.com/api/docs/). To login, the username is "apidocs" (no quotes) and password is "ap1d0cs" (those are numbers 1 and 0 instead of 'i' and 'o' respectively). Each Company on Setster has many Locations (each with its own id). Each Location has and belongs to many Services (each with its own id). For each Service available at a Location, there are many Availabilities, which you can get for either a specific day or week. The documentation goes into further detail and you will want to be familiar with the responses you get for the different endpoints so you can leverage Setster in an efficient manner. If you have any questions feel free to talk with Stavo as he is in touch with the Setster team.
