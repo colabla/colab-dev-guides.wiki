@@ -3,7 +3,7 @@
 - **Gulp** Task runner similar to Grunt. My Gulp setup does the following: compile & minify SCSS, minify front-end JavaScript, automate tests, lint your SCSS & JavaScript (find errors and force you to correct them). Some of the gulp tasks are responsible for running other gulp tasks in a specific order.
 - **Bower** Front-end dependency manager
 - **lodash** Functional Programming and other good things. Required for some of the bigger dependencies.
-- **moment.js** Very helpful & easy-to-use library for working with dates & times.
+- **moment.js** Very helpful & easy-to-use library for working with dates & times (formatting dates into a specific String, manipulating dates and times to calculate another date/time).
 - **Angular Google Maps ([link](https://angular-ui.github.io/angular-google-maps/#!/))** For better control over Google Maps (I LOVE this tool and encourage any dev using Angular to check it out)
 - **Bootstrap CSS** (no JavaScript yet) for pretty styling. Coming soon: custom Bootstrap Theme for Agepath?
 - **Angular Bootstrap Calendar ([link](https://github.com/mattlewis92/angular-bootstrap-calendar))** for manipulating a calendar in apps that use AngularJS and Bootstrap, no JQuery required (unlike ui-calendar...)! You can edit your .bowerrc to remove the JQuery dependency that comes with Bootstrap (one of many bugs but this project shows promise in my opinion)
