@@ -14,7 +14,7 @@ CSS
 
 * add stuff here
 
-Front End Tools
+Front End
 
 * [[AngularJS 1|AngularJS 1]]
 * [[AngularJS 2|AngularJS 2]]
@@ -23,7 +23,7 @@ Front End Tools
 * [[Twitter Bootstrap|Twitter Bootstrap]]
 * [[Task Runners|Task Runners]]
 
-Back End Tools
+Back End
 
 * [[Node|Node]]
 * [[Meteor|Meteor]]
