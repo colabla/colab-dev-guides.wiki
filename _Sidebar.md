@@ -20,6 +20,11 @@
 * [[Node|Node]]
 * [[Ruby on Rails|Ruby on Rails]]
 
+**Full Stack**
+
+* [[Meteor|Meteor]]
+* [[MEAN|MEAN]]
+
 **Databases & Querying**
 
 * [[MongoDB|MongoDB]]
@@ -30,11 +35,6 @@
 
 * [[Redis|Redis]]
 * [[Memcached|Memcached]]
-
-**Full Stack**
-
-* [[Meteor|Meteor]]
-* [[MEAN|MEAN]]
 
 **Organization**
 
