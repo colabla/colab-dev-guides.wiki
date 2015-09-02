@@ -1,5 +1,5 @@
 #Tools
-- **Angular(1.4.x)** Latest release of Angular
+- **Angular(1.4.x)** Latest release of Angular at start of development
 - **Gulp** Task runner similar to Grunt. My Gulp setup does the following: compile & minify SCSS, minify front-end JavaScript, automate tests, lint your SCSS & JavaScript (find errors and force you to correct them)
 - **Bower** Front-end dependency manager
 - **lodash** Functional Programming and other good things. Required for some of the bigger dependencies.
