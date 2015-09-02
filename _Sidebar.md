@@ -2,26 +2,16 @@
 
 * add stuff here
 
-**JavaScript**
-
-* [[Async JavaScript|Async JavaScript]]
-
-**HTML**
-
-* add stuff here
-
-**CSS**
-
-* add stuff here
-
 **Front End**
 
+* [[JavaScript|JavaScript]]
+* [[HTML|HTML]]
+* [[CSS / SASS|CSS / SASS]]
+* [[Twitter Bootstrap|Twitter Bootstrap]]
 * [[AngularJS 1|AngularJS 1]]
 * [[AngularJS 2|AngularJS 2]]
 * [[EmberJS|EmberJS]]
 * [[ReactJS|ReactJS]]
-* [[SASS|SASS]]
-* [[Twitter Bootstrap|Twitter Bootstrap]]
 * [[Task Runners|Task Runners]]
 
 **Back End**
