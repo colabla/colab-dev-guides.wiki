@@ -6,7 +6,7 @@ Create a responsive web app that has a landing page with info about you and a wo
 
 * Must be a SPA (single page app). After initial load, no page refreshes to move between splash page and TODO list!
 
-* Must follow the layout indicated in the provided wire-frames (dimensions do not have to _exact_, use your judgment in what widths/heights should be a static 'px' value and what should be a '%' value. Remember: the goal is RESPONSIVE!).
+* Must follow the layout indicated in the provided wire-frames (dimensions do not have to be _exact_, use your judgment in what widths/heights should be a static 'px' value and what should be a '%' value. Remember: the goal is RESPONSIVE!).
 
 * Must be responsive for mobile phones as well as desktop (we will consider device width < 768px as mobile and device width >= 768px as desktop).
 
