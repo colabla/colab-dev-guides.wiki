@@ -4,7 +4,7 @@ General Practices
 
 JavaScript
 
-*[[Async JavaScript|Async JavaScript]]
+* [[Async JavaScript|Async JavaScript]]
 
 HTML
 
