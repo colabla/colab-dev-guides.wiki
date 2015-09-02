@@ -1,6 +1,16 @@
 General Practices
 
-Front End
+* add stuff here
+
+JavaScript
+
+* add stuff here
+
+HTML
+
+* add stuff here
+
+Front End Tools
 
 * [[AngularJS 1|AngularJS 1]]
 * [[AngularJS 2|AngularJS 2]]
@@ -9,8 +19,19 @@ Front End
 * [[Twitter Bootstrap|Twitter Bootstrap]]
 * [[Task Runners|Task Runners]]
 
-Back End
+Back End Tools
 
 * [[Node|Node]]
 * [[Meteor|Meteor]]
 * [[Ruby on Rails|Ruby on Rails]]
+
+Organization
+
+* [[Vertical File Structure|Vertical File Structure]]
+* [[Horizontal File Structure|Horizontal File Structure]]
+
+Deployment
+
+* [[AWS Elastic Beanstalk|AWS Elastic Beanstalk]]
+* [[AWS OpsWorks|AWS OpsWorks]]
+* [[Heroku|Heroku]]
