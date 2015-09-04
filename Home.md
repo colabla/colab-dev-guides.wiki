@@ -6,3 +6,4 @@
 *  [Grolab Blog ](https://github.com/colabla/colab-dev-guides/wiki/Grolab-wordpress-heroku-website-using-The-Ken-Theme) - Wordpress - Heroku - PostgreSQL
 *  [Mooch ](https://github.com/colabla/mooch/blob/gwitwer/README.md) - Meteor - React.js 
 *  [Wraps](https://github.com/colabla/colab-dev-guides/wiki/Wraps) - Cratejoy - Angular.js
+*  [HotelFundr](https://github.com/colabla/hotelfundr/blob/heroku-master/README.md) - Ruby on Rails - MongoDB - FundAmerica API
