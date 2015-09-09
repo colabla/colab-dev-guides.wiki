@@ -1,0 +1,43 @@
+# JavaScript
+
+JavaScript powers the web. It is a unique and absolutely necessary programming language in that all modern browsers are shipped with support to allow JavaScript to communicate with the DOM which includes rendered HTML (document) and page properties (window).
+
+## What can it do?
+
+JavaScript gives you full control of your webpage in ways that HTML and CSS are not equipped to handle. It can respond to events, perform actions based on logic, compute values, and even make changes to the HTML.
+
+The number of use cases is incredibly vast and really, the best I can say about it is whatever can't be handled in HTML5 and CSS3 can be handled by JavaScript. A few (_very_ few) use cases that are incredibly common are:
+* "Listen" to events (clicks, timed actions, input change, etc.)
+* Change the view
+* Call a RESTful API from the client
+* String together complex animations (that would be cumbersome to do in CSS3)
+* Detect page properties (URL string, cookies, localStorage, etc.)
+* Tons more, go out and experiment!
+
+## Need to know's
+
+### Single Threaded implementation and the Event Loop
+
+"Single threaded" is exactly what it sounds like, **there is only one single thread executing your JavaScript.** The thread is constantly running in a loop, processing all _synchronous_ actions immediately and sequentially, while placing all _asynchronous_ actions onto a dedicated message queue, which get popped on the appropriate run of the loop. **Ta-da! Event Loop.**
+
+What do I mean by "synchronous actions"? Synchronous actions are things that can be called and provide a return immediately. These are run one at a time sequentially such that the thread halts execution of a synchronous action until the synchronous actions before it have completed.
+
+Example:
+
+    var a;
+    console.log(a);
+    a = 5;
+    console.log("HARLO WARLD!");
+    console.log(a);
+
+Everything here is synchronous and will fire off one by one as expected.
+
+    undefined
+    HARLO WARLD!
+    5
+
+Now the fun part:
+
+### Asynchronous / AJAX ###
+
+We know synchronous actions on the event loop execute in order, but what about **asynchronous** actions? Asynchronous actions are those that are placed on the event loop's queue to be executed at a run some time after the current run.
