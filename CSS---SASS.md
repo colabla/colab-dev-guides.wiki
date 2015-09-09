@@ -1,4 +1,4 @@
-## How to debug your CSS mobile
+## How to debug your CSS on mobile
 ### Option 1:
 - With latest version of Google Chrome, open Chrome developer tools (right click on the page --> Inspect Element)
 - You should see a small icon in top-left corner that looks like a phone (next to magnifying glass). Click it.
