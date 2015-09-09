@@ -18,7 +18,7 @@ The number of use cases is incredibly vast and really, the best I can say about 
 
 ### Single Threaded implementation and the Event Loop
 
-"Single threaded" is exactly what it sounds like, **there is only one single thread executing your JavaScript.** The thread is constantly running in a loop, processing all _synchronous_ actions immediately and sequentially, while placing all _asynchronous_ actions onto a dedicated message queue, which get popped on the appropriate run of the loop. **Ta-da! Event Loop.**
+"Single threaded" is exactly what it sounds like, **there is only one single thread executing your JavaScript.** The thread is constantly running in a loop, processing all _synchronous_ actions immediately and sequentially, while placing all _asynchronous_ actions onto a dedicated message queue, which get popped on the appropriate run, or _tick_, of the loop. **Ta-da! Event Loop.**
 
 What do I mean by "synchronous actions"? Synchronous actions are things that can be called and provide a return immediately. These are run one at a time sequentially such that the thread halts execution of a synchronous action until the synchronous actions before it have completed.
 
