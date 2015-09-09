@@ -4,6 +4,7 @@
 - You should see a small icon in top-left corner that looks like a phone (next to magnifying glass). Click it.
 - Your browser window should change and you can select a device to "spoof". Refresh the page for optimal results.
 - Edit your SCSS/CSS
+
 ### Option 2:
 - Connect both your phone and your computer to the same wi-fi network.
 - Are you running a server via localhost? Great. You will need to know which port you are using on localhost (often this will be port 3000).
