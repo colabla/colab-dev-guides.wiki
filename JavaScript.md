@@ -46,3 +46,18 @@ The typical pieces of basic asynchronous JavaScript functions are:
 
 1. A synchronous action that registers work which cannot be immediately returned (ex: HTTP requests, setTimeout)
 2. A callback function or trigger that is placed on the next tick of the event loop, after the result of the work does return
+
+Example:
+
+    function exampleCallback() {
+      console.log("THIS FUNCTION GETS CALLED SYNCHRONOUSLY ONCE THE APPROPRIATE TICK IS PROCESSED!");
+    };
+
+    setTimeout(exampleCallback, 1000);
+
+Basically, what's happening is that after 1000ms (1 second), the `exampleCallback()` function will be fired and we can see our console printout. More in depth:
+
+* Our event loop reads the written code top to bottom.
+* Initializing our variable `exampleCallback` is written first, so the assignment takes place.
+* `setTimeout` runs synchronously, starting a timer and registering that `exampleCallback` will eventually be called.
+* After 1000ms, `exampleCallback` is placed on the next tick, and executed after any current blocking synchronous actions are completed.
