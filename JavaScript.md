@@ -60,4 +60,6 @@ Basically, what's happening is that after 1000ms (1 second), the `exampleCallbac
 * Our event loop reads the written code top to bottom.
 * Initializing our variable `exampleCallback` is written first, so the assignment takes place.
 * `setTimeout` runs synchronously, starting a timer and registering that `exampleCallback` will eventually be called.
-* After 1000ms, `exampleCallback` is placed on the next tick, and executed after any current blocking synchronous actions are completed.
+* After 1000ms, `exampleCallback` is placed on the next tick, and is executed synchronously after any current blocking synchronous actions are completed.
+
+**NOTE:** In this example, we used `setTimeout` set to 1 second. However, this does not mean that `exampleCallback` will be executed _exactly_ after 1 second. What actually happens is that after 1 second, `exampleCallback` is queued up and popped on the next tick. The next tick cannot occur until all actions on the current tick have completed. So, if a page/browser is still processing synchronous work by the time 1 second is up, the callback will not execute until these are completed.
