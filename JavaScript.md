@@ -75,3 +75,25 @@ Basically, what's happening is that after 1000ms (1 second), the `exampleCallbac
     }());
 
 Now that I've spammed your console, you should hopefully notice slight fluctuations in the exact ms difference. If you try this on a page with a lot of effects and code being run, the discrepancies become more noticeable. You can also see much larger gaps if you change tabs while this is running (browser work is also blocking, hence you may notice on sites that ask you to wait certain time periods that the timer goes screwy if you decide to stick it to the man and browse a different tab while waiting).
+
+## External Resources
+
+### Useful Libraries/Frameworks
+
+#### Universal
+
+[lodash](https://lodash.com/docs) - A crazy useful utility / functional programming tool that gives you easy to use syntax for iterators, bindings, comparisons, Object extensions, etc.
+
+[q](https://github.com/kriskowal/q) - Implements asynchronous Promises. See the explanation of Promises and why they are preferred to passing callback functions for asynchronous events. (TODO!) It is important to note that in ES6, Promises are supported as a native Object.
+
+#### Frontend
+
+#### Backend
+
+### Style Guides, Best Practices, Misc.
+
+[ES6](https://babeljs.io/docs/learn-es2015/) - ES6 (or ES2015) is the newest accepted version of JavaScript. This page details out the key changes and additions that we should get comfortable with. Babel is also a transpiler that takes ES6 code you write and convert it to ES5 code for use (ES6 is not yet widely supported by all browsers).
+
+[Ponyfoo](http://ponyfoo.com/) - An excellent in depth blog of JavaScript technical details. *Highly recommended*
+
+[JS The Right Way](http://jstherightway.org/) - Nice little guide, great for beginners or people about to dive deep into the refactoring stage. Important to note: 'Despite the name, this guide doesn't necessarily mean "the only way" to do JavaScript.' (taken from their introduction)
