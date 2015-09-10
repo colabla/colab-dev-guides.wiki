@@ -1,3 +1,11 @@
+## What is CSS?
+
+CSS (Cascading Style Sheets) is a language used to set the styles of your page, or how it looks. It is capable of quite a bit, providing a method to create animations (keyframes), and handling user-triggered effects such as hovers, focuses, visited links, and more. It works by attaching rules to all elements that fall under a _selector_.
+
+## Selectors
+
+Selectors are a way for you to specify a target element (or elements) to apply your styles to. Selectors can get very specific when you need them to, even adopting some conditional rules to isolate your desired target from similar elements.
+
 ## How to debug your CSS on mobile
 ### Option 1:
 - With latest version of Google Chrome, open Chrome developer tools (right click on the page --> Inspect Element)
