@@ -41,3 +41,8 @@ Now the fun part:
 ### Asynchronous / AJAX ###
 
 We know synchronous actions on the event loop execute in order, but what about **asynchronous** actions? Asynchronous actions are those that are placed on the event loop's queue to be executed at a run some time after the current run.
+
+The typical pieces of basic asynchronous JavaScript functions are:
+
+1. A synchronous action that registers work which cannot be immediately returned (ex: HTTP requests, setTimeout)
+2. A callback function or trigger that is placed on the next tick of the event loop, after the result of the work does return
