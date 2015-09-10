@@ -62,4 +62,16 @@ Basically, what's happening is that after 1000ms (1 second), the `exampleCallbac
 * `setTimeout` runs synchronously, starting a timer and registering that `exampleCallback` will eventually be called.
 * After 1000ms, `exampleCallback` is placed on the next tick, and is executed synchronously after any current blocking synchronous actions are completed.
 
-**NOTE:** In this example, we used `setTimeout` set to 1 second. However, this does not mean that `exampleCallback` will be executed _exactly_ after 1 second. What actually happens is that after 1 second, `exampleCallback` is queued up and popped on the next tick. The next tick cannot occur until all actions on the current tick have completed. So, if a page/browser is still processing synchronous work by the time 1 second is up, the callback will not execute until these are completed.
+**NOTE:** In this example, we used `setTimeout` set to 1 second. However, this does not mean that `exampleCallback` will be executed _exactly_ after 1 second. What actually happens is that after 1 second, `exampleCallback` is queued up and popped on the next tick. The next tick cannot occur until all actions on the current tick have completed. So, if a page/browser is still processing synchronous work by the time 1 second is up, the callback will not execute until these are completed. You can try out the following modified `setTimeout` example:
+
+    var start;
+    (function register() {
+      start = new Date();
+      setTimeout(function() {
+        var end = new Date();
+        console.log((end-start), "<-- Should be 1000");
+        register();
+      }, 1000);
+    }());
+
+Now that I've spammed your console, you should hopefully notice slight fluctuations in the exact ms difference. If you try this on a page with a lot of effects and code being run, the discrepancies become more noticeable. You can also see much larger gaps if you change tabs while this is running (browser work is also blocking, hence you may notice on sites that ask you to wait certain time periods that the timer goes screwy if you decide to stick it to the man and browse a different tab while waiting).
