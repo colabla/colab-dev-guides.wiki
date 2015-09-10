@@ -1,5 +1,3 @@
-# JavaScript
-
 JavaScript powers the web. It is a unique and absolutely necessary programming language in that all modern browsers are shipped with support to allow JavaScript to communicate with the DOM which includes rendered HTML (document) and page properties (window).
 
 ## What can it do?
