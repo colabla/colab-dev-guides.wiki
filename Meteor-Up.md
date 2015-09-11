@@ -1,0 +1,1 @@
+[Meteor Up](https://github.com/arunoda/meteor-up) is a script to help deploy Meteor applications to AWS. It's super easy to use and is very reliable. Colab has used it to deploy [Mooch](http://www.learntomooch.com). Instructions and examples to follow!
