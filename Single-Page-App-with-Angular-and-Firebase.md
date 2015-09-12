@@ -15,4 +15,4 @@ This app will eventually evolve to handle the subscription of and order process 
 1. Setup an account at <a href="https://www.firebase.com/" target="_blank" title="Firebase Website">Firebase.</a>
 2. Create an app from the dashboard. Then click manage app. 
 3. Download the zip file from [angular-seed](https://github.com/angular/angular-seed) extract all the files from the directory and put them in a new directory that you created. 
-4. Open directory in your text editor and in file package.json insert js``"firebase": "*"`` inside devDependencies bracket. 
+4. Open directory in your text editor and in file package.json insert ```js"firebase": "*"``` inside devDependencies bracket. 
