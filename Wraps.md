@@ -6,7 +6,9 @@ If you have experience with Shopify, then Cratejoy will appear very similar. A l
 - [Jinja documentation](http://jinja.pocoo.org/docs/dev/templates/) - This is more Jinja-specific and explains the syntax a little bit better. In the Cratejoy text editor you should be able to write {{ 1+2 }} in an HTML file and view "3" on the page. Conditional statements use the words "and" and "or" instead of && or || like in Ruby/JavaScript.
 
 ### Sinatra
-- [Sinatra and Stripe] (https://stripe.com/docs/checkout/guides/sinatra) play VERY nicely together. The back-end that processes payments on pre-orders is one file strong. I tweaked it slightly so that we have more control over what payment amount gets sent to the back-end. Similar projects that have one page quick checkout can use this stack.
+- [Sinatra and Stripe] (https://stripe.com/docs/checkout/guides/sinatra) play VERY nicely together. The back-end that processes payments on pre-orders is one file strong. I tweaked it slightly so that we have more control over what payment amount gets sent to the back-end. Similar projects of the Single-Page-App quick checkout-type can use this stack.
+- Sinatra back-end has only one route for processing payments. The rest of this app mostly uses AngularJS.
+
 ### Other
-- Use Google Chrome inspector to debug CSS-related issues. Some themes have very specifically targeted CSS.
+- Use Google Chrome inspector (right-click --> inspect element) to debug CSS-related issues. Some themes have very specifically targeted CSS.
 - There are plans to develop our own internal theme using the API.
