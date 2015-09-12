@@ -15,4 +15,6 @@ This app will eventually evolve to handle the subscription of and order process 
 1. Setup an account at <a href="https://www.firebase.com/" target="_blank" title="Firebase Website">Firebase.</a>
 2. Create an app from the dashboard. Then click manage app. 
 3. Download the zip file from [angular-seed](https://github.com/angular/angular-seed) extract all the files from the directory and put them in a new directory that you created. 
-4. Open directory in your text editor and in file package.json insert ```"firebase": "*"``` inside devDependencies bracket. 
+4. Open directory in your text editor and in file package.json insert ```"firebase": "*"``` inside devDependencies bracket. and add ```<script src="bower_components/firebase/firebase.js"></script>``` at the bottom of index.html below the angular script tags.
+5. In current app directory from terminal run ```sudo npm install``` then type ```npm start``` and go to localhost:8000
+6. Install Foundation run ```bower install foundation --save```. and put this link at the top of the index.html page ```<link rel="stylesheet" href="bower_components/foundation/css/foundation.css">```
