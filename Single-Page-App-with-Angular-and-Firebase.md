@@ -38,7 +38,7 @@ This app will eventually evolve to handle the subscription of and order process 
 ```
 <div class="container">
     <div class="row">
-      <div class="large-12 colunms">
+      <div class="large-12 columns">  <!-- FOUNDATION CLASS -->
         <h1>Wraps</h1> <!-- header title -->
         <hr>
       </div>
@@ -65,7 +65,7 @@ angular.module('wrapApp', [
 
 ```
 
-* Inject firebase into the controller and add $scope as we will need access to the scope. consolog.log the scope to test if it controller is connected properly. If not try to restart the server and check your console for a connection to the controller. 
+* Inject firebase into the controller and add $scope as we will need access to the scope. consolog.log the scope to test if the controller is connected properly. If not try to restart the server and check your console for a connection to the controller. 
 
 ```js
 angular.module('wrapApp.contacts', ['ngRoute', 'firebase'])
@@ -82,3 +82,92 @@ angular.module('wrapApp.contacts', ['ngRoute', 'firebase'])
           console.log($scope);
 }]);
 ```
+* Put this in the ```contacts.html``` to add the name and email inputs to obtain from a contact.
+
+```
+<div class="row" ng-controller="ContactsCtrl">
+	<div class="large-10 columns"> <!-- FOUNDATION CLASS -->
+			<!-- ADD CONTACT -->
+			
+		<form>
+		  		<h3>Add Contact</h3>
+		  		<!-- Add Form -->
+		  		<div class="row">
+				    <div class="large-6 columns">
+				      <label>Name:
+				        <input type="text" ng-model="name" placeholder="Contact Name" required />
+				      </label>
+				    </div>
+				    <div class="large-6 columns">
+				      <label>Email:
+				        <input type="text" ng-model="email" placeholder="Contact Email" required />
+				      </label>
+				    </div>
+				 </div>
+				 <div class="row">
+				    <div class="large-12 columns">
+				        <input type="submit" value="Sign Up" class="button" />
+				    </div>
+				 </div>
+		</form>
+	</div>
+</div>
+
+```
+
+* Let's connect to that firebase db created earlier by adding this code to the controller below ```console.log($scope);```. Copy the url from the db that was created homepage and use it in this code.
+
+```js
+	var ref = new Firebase('https://nameofappdb.firebaseio.com/contacts'); //USE DB URL IN THIS LINE with/contacts added for collection.       
+
+    //GET CONTACTS
+		$scope.contacts = $firebaseArray(ref);
+ 		
+ 		//SUBMIT CONTACT
+		$scope.addFormSubmit = function() {
+			console.log('adding contact...');
+
+				//ASSIGN VALUES
+				if($scope.name){ var name = $scope.name } else { var name = null; }
+				if($scope.email){ var email = $scope.email } else { var name = null; }
+
+				//BUILD OBJECT 
+				$scope.contacts.$add({
+					name: name,
+					email: email
+
+				}).then(function(ref) {
+						var id = ref.key();
+						console.log('Added Contact with ID: '+id);
+
+						//Clear the form 
+						clearFields();
+
+						//Send Message 
+						$scope.msg = "Contact Added";
+				});
+
+
+		}
+
+		// Clear $scope Fields
+	function clearFields(){
+		console.log('Clearing All Fields...');
+
+		$scope.name = '';
+		$scope.email = '';
+		
+	}
+```
+
+* This code above will clear all the inputs fields after it submits and output a message which can be dynamically displayed in the view. You will alter contacts.html like so by adding an alert box div with double curlies calling the msg from ```contacts.js``` and add the ng-submit directive to call the addFormSubmit function. Now when submit successful a nice message should appear up top and the input fields should clear. Also check the firebase db to see the info stored inside the named attributes from the form. 
+
+```
+
+	<div data-alert ng-show="msg" class="alert-box">{{msg}}</div>
+		<form ng-submit="addFormSubmit()">
+
+
+```
+
+##Part 2 (Adding in Stripe api tutorial plus Adam's Sinatra code) ...
