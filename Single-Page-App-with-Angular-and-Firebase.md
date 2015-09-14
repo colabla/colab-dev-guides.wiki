@@ -46,6 +46,39 @@ This app will eventually evolve to handle the subscription of and order process 
   <div ng-view></div>
 </div> <!-- END CONTAINER -->
 ```
-* Notice the ng-view is placed inside the container below the row. The angular-seed directory places ```ng-view``` by it-self make sure you only have one ```ng-view``` in your index or it will duplicate the view. Also delete the line about angular version. It is not needed for this app.
+* Notice the ng-view is placed inside the container below the row. The angular-seed directory places ```ng-view``` by it-self make sure you only have one ```ng-view``` in your index or it will duplicate the view. Also delete the line about angular version. It is not needed for this app. At top of the index.html delete the links to html5boilerplate, normalize.css, and modernizer. They are not needed for this app. 
 * Add this script link tag ```<script src="bower_components/jquery/dist/jquery.js"></script>``` above the body but below the ```app.css``` link tag.
-* Go to ```localhost:8000/#!/contacts``` and you should see the title with an horizontal line at top of page.
+* Go to ```localhost:8000/#!/contacts``` and you should see the title with a horizontal line at the top of the page.
+
+<strong>Configure The Contacts Controller</strong> 
+
+* Open ```app.js``` and below ```ngRoute``` declare the firebase object, ngAnimate, and the contacts module.
+
+```js
+
+angular.module('wrapApp', [
+  'ngRoute',
+  'ngAnimate', 
+  'firebase',
+  'wrapApp.contacts'
+]).
+
+```
+
+* Inject firebase into the controller and add $scope as we will need access to the scope. consolog.log the scope to test if it controller is connected properly. If not try to restart the server and check your console for a connection to the controller. 
+
+```js
+angular.module('wrapApp.contacts', ['ngRoute', 'firebase'])
+
+.config(['$routeProvider', function($routeProvider) {
+  $routeProvider.when('/contacts', {
+    templateUrl: 'contacts/contacts.html',
+    controller: 'ContactsCtrl'
+  });
+}])
+
+//CONTACT CONTROLLER
+.controller('ContactsCtrl', ['$scope', '$firebaseArray', function($scope, $firebaseArray) {
+          console.log($scope);
+}]);
+```
