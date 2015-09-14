@@ -160,7 +160,7 @@ angular.module('wrapApp.contacts', ['ngRoute', 'firebase'])
 	}
 ```
 
-* This code above will clear all the inputs fields after it submits and output a message which can be dynamically displayed in the view. You will alter contacts.html like so by adding an alert box div with double curlies calling the msg from ```contacts.js``` and add the ng-submit directive to call the addFormSubmit function. Now when submit successful a nice message should appear up top and the input fields should clear. Also check the firebase db to see the info stored inside the named attributes from the form. 
+* This code above will clear all the inputs fields after it submits and output a message which can be dynamically displayed in the view. You will alter contacts.html like so by adding an alert box div just above the form tag with double curlies calling the msg from ```contacts.js``` and add the ng-submit directive to the form tag to call the addFormSubmit function. Now when submit successful a nice message should appear up top and the input fields should clear. Also check the firebase db to see the info stored inside the named attributes from the form. 
 
 ```
 
