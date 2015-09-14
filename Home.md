@@ -7,3 +7,4 @@
 *  [Mooch ](https://github.com/colabla/mooch/blob/gwitwer/README.md) - Meteor - React.js 
 *  [Wraps](https://github.com/colabla/colab-dev-guides/wiki/Wraps) - Cratejoy - Angular.js - Sinatra
 *  [HotelFundr](https://github.com/colabla/hotelfundr/blob/heroku-master/README.md) - Ruby on Rails - MongoDB - FundAmerica API
+*  [Single Page App with Angular and Firebase](https://github.com/colabla/colab-dev-guides/wiki/Single-Page-App-with-Angular-and-Firebase) - Angular - firebase - Stripe API - Sinatra
