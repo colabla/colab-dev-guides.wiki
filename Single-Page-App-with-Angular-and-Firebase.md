@@ -17,7 +17,7 @@ This app will eventually evolve to handle the subscription of and order process 
 3. Download the zip file from [angular-seed](https://github.com/angular/angular-seed) extract all the files from the directory and put them in a new directory that you created. 
 
 <strong>Configure the angular seed app</strong>
-* Open directory in your text editor and in file package.json insert ```"firebase": "*"``` inside devDependencies bracket. and add ```<script src="bower_components/firebase/firebase.js"></script>``` at the bottom of index.html below the angular script tags. To run firebase with angular you will also need to run ```bower install angularfire --save```.
+* Open directory in your text editor and in file ```package.json``` insert ```"firebase": "*"``` inside devDependencies bracket. and add ```<script src="bower_components/firebase/firebase.js"></script>``` at the bottom of index.html below the angular script tags. To run firebase with angular you will also need to run ```bower install angularfire --save```. In order to use some cool animating effects we will need ngAnimate run ```bower install angular-animate --save```.
 * cd into the app directory from terminal run ```sudo npm install``` then type ```npm start``` and go to localhost:8000
 * Install Foundation run ```bower install foundation --save```. and put this link at the top of the index.html page ```<link rel="stylesheet" href="bower_components/foundation/css/foundation.css">```
 * Open file ```app.js``` and change to the default app name after ```angular.module``` to customize your app in my case I changed it to wrapApp. This instance will be called in the index.html and in view controller change the default app name in those files as well. Delete version, view1, and view2 but leave ngRoute. Change the route name below to ```'/contacts'```. As the point is to save contact info.
@@ -28,8 +28,6 @@ This app will eventually evolve to handle the subscription of and order process 
  <script src="bower_components/angular/angular.js"></script>
  <script src="bower_components/angular-route/angular-route.js"></script>
  <script src="bower_components/angular-animate/angular-animate.js"></script>
- <script type="text/javascript" src="https://js.stripe.com/v2/"></script>
- <script type="text/javascript" src="bower_components/angular-payments/lib/angular-payments.js"></script>
  <script src="bower_components/firebase/firebase.js"></script>
  <script src="bower_components/angularfire/dist/angularfire.js"></script>
  <script src="bower_components/foundation/js/foundation.js"></script>
@@ -50,3 +48,4 @@ This app will eventually evolve to handle the subscription of and order process 
 ```
 * Notice the ng-view is placed inside the container below the row. The angular-seed directory places ```ng-view``` by it-self make sure you only have one ```ng-view``` in your index or it will duplicate the view. Also delete the line about angular version. It is not needed for this app.
 * Add this script link tag ```<script src="bower_components/jquery/dist/jquery.js"></script>``` above the body but below the ```app.css``` link tag.
+* Go to ```localhost:8000/#!/contacts``` and you should see the title with an horizontal line at top of page.
