@@ -1,7 +1,7 @@
 **General Practices**
 
 * add stuff here
-* Wordpress 
+* [Wordpress](https://github.com/colabla/colab-dev-guides/wiki/Wordpress---local-development-with-MAMP-for-OS-X) 
 
 **Front End**
 
