@@ -1,6 +1,7 @@
 ## Examples of Mocha Unit tests
 
 (unit tests ... for your models)
+Your tests will usually fit into a confusing combination of "describe" and "it" blocks. "describe" will identify the name of a test suite (this outputs as one of the headers when you run your tests), while "it" will identify a test (this outputs as one of the items in your checklist when you run your tests). So your test suite is like the name you give to a list (and you can nest lists within lists) while the tests are the things that add up to show you how many of your tests are passing, failing, whatever.
 
     var should = require('should'),
     mongoose = require('mongoose'),
