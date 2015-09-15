@@ -8,3 +8,4 @@
 *  [Wraps](https://github.com/colabla/colab-dev-guides/wiki/Wraps) - Cratejoy - Angular.js - Sinatra
 *  [HotelFundr](https://github.com/colabla/hotelfundr/blob/heroku-master/README.md) - Ruby on Rails - MongoDB - FundAmerica API
 *  [Single Page App with Angular and Firebase](https://github.com/colabla/colab-dev-guides/wiki/Single-Page-App-with-Angular-and-Firebase) - Angular - firebase - Stripe API - Sinatra
+* [Wordpress local development with MAMP for OS X](https://github.com/colabla/colab-dev-guides/wiki/Wordpress---local-development-with-MAMP-for-OS-X)
