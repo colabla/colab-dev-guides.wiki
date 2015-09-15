@@ -31,4 +31,21 @@ define('DB_CHARSET', 'utf8');
 define('DB_COLLATE', '');
 
 ``` 
-###### 4. 
+###### 4. [Go here.](https://api.wordpress.org/secret-key/1.1/salt/) To generate the special keys and salts for authentication for wordpress installation. Copy the entire code block and paste it over the existing code block in ```wp-config-sample.php```.
+```php
+
+define('AUTH_KEY',         'SPECIAL_KEY');
+define('SECURE_AUTH_KEY',  'SPECIAL_KEY');
+define('LOGGED_IN_KEY',    'SPECIAL_KEY');
+define('NONCE_KEY',        'SPECIAL_KEY');
+define('AUTH_SALT',        'SPECIAL_KEY');
+define('SECURE_AUTH_SALT', 'SPECIAL_KEY');
+define('LOGGED_IN_SALT',   'SPECIAL_KEY');
+define('NONCE_SALT',       'SPECIAL_KEY');
+
+```
+###### 5. This is optional but it makes it harder for bots to sniff out a wordpress site if you change this line ```$table_prefix  = 'wp_';``` to anything with two initials for example ```$table_prefix  = 'cb_';```.
+###### 6. Change the name of file ```wp-config-sample.php``` to ```wp-config.php```.
+###### 7. <strong>Installing Wordpress</strong> - go to [http://localhost:8888/](http://localhost:8888/) to begin installing wordpress. Create a title, username, password, click install and login. Congratulations. You've installed wordpress locally! 
+
+## Part 2 uploading the theme and creating a child theme to build on top. 
