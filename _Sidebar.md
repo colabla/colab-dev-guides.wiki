@@ -1,7 +1,7 @@
 **General Practices**
 
 * add stuff here
-
+* Wordpress 
 **Front End**
 
 * [[JavaScript|JavaScript]]
