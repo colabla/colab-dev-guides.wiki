@@ -1,6 +1,6 @@
 #Tools
 - **Angular(1.4.x)** Latest release of Angular at start of development
-- **Gulp** Task runner similar to Grunt. My Gulp setup does the following: compile & minify SCSS, minify front-end JavaScript, automate tests, lint your SCSS & JavaScript (find errors and force you to correct them)
+- **Gulp** Task runner similar to Grunt. My Gulp setup does the following: compile & minify SCSS, minify front-end JavaScript, automate tests, lint your SCSS & JavaScript (find syntax errors and force you to correct them)
 - **Bower** Front-end dependency manager
 - **lodash** Functional Programming and other good things. Required for some of the bigger dependencies. Useful for checking if an object is empty, among other things.
 - **moment.js** Very helpful & easy-to-use library for working with dates & times.
@@ -11,7 +11,7 @@
 - **Mocha** for unit and CRUD testing!
 - **Karma** for client-side testing (more to come)
 - **Protractor, PhantomJS** for e2e testing (more to come)
-- **Angular UI Router**
+- **Angular UI Router** for front-end routing. I found this link VERY helpful for figuring out how to set up my routes: [ui router faq](https://github.com/angular-ui/ui-router/wiki/Frequently-Asked-Questions#how-to-set-up-a-defaultindex-child-state)
 
 #About Vertical Folder Structure
 Prior to beginning this project, I read MEAN Web Development by Amos Haviv. I can share my login info for the eBook if you are interested. In Chapter 3 there is a great section that explains Vertical Folder Structure. The vertical folder structure places all of your features in a **modules** folder at root. Each feature folder has a **client** folder and **server** folder. Each of these folders contains all of the [client, server]-side files for that feature. It comes in handy when working on one feature in isolation because all of your front-end and back-end code for that feature is in its own folder. The most confusing thing to me about Vertical Folder Structure is pattern-matching your paths in Gulp.
