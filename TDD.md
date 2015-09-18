@@ -66,7 +66,7 @@ We can also test routes in our app. Usually these routes will initiate a control
 
 ## AngularJS Testing with Jasmine & Karma
 
-Jasmine is the testing framework. Karma is the test runner that allows you to test your JavaScript code without a browser. Jasmine can be used to test plain JavaScript as well as Angular and probably many other front-end frameworks.
+Jasmine is the testing framework. Karma is the preferred Angular test runner that allows you to test your JavaScript code without a browser. Jasmine can be used to test plain JavaScript as well as Angular and probably many other front-end frameworks.
 
 The easiest place in my opinion to get started with testing your Angular app is in your Angular controllers. You can test that certain values on the controller scope (or as it likes to call itself, $scope) are initialized and/or have a specific default value. Check the following example code:
 
