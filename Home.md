@@ -1,5 +1,6 @@
 ##Welcome to the colab-dev-guides wiki!
 
+The pages listed below are README's for previous projects we have done and contain details specific to that project. If you are part of the Colab team and believe one of these project write ups would be beneficial, contact david for access.
 
 *  [Agepath ](https://github.com/colabla/colab-dev-guides/wiki/Agepath) - Angular.js - MongoDB
 *  [Pop Quiz ](https://github.com/colabla/colab-dev-guides/wiki/PopQuiz) - Angular.js - MongoDB
