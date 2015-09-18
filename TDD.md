@@ -46,6 +46,10 @@ Our tests are usually written with a combination of "describe" and "it" blocks. 
       });
 With unit tests, I like to write at least one test that checks if a model (such as User above, or could be something like Article or Quiz) will save without any errors in business logic (a good example of this is the test above). Then, I check for a healthy balance of flaws; as an example maybe email is required and User u tries to get created without an email. So the next test we would write would be almost identical to the test above and might look like the block below.
 
+
+Note how in the example above, we use **should.not.exist(err)**, while in the example below, we use **should.exist(err)** to test for the absence and presence of an error with saving, respectively.
+
+
     it('should require an email when saving', function (done) {
       var u = new User(user);
       u.email = '';
