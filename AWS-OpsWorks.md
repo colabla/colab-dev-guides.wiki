@@ -31,20 +31,20 @@ You can also easily add software not in the normal RoR Chef setup via DEB or RPM
 
 Even if there isn't a magic DEB package out there, you can use/write custom Chef recipes, which communicate with your instances directly and can be used for specifying configuration or downloading dependencies.
 
-**Example**, the following Chef recipe is run on "Deploy" for a RoR app and exposes OpsWorks Layer environment variables to an accessible location in the app code and runs a background worker daemon on identified instance names:
+**Example**, the following Chef recipe is run on "Deploy" and copies the OpsWorks Layer environment variables to a 'app.env' file to source for running scripts:
 
 ```ruby
 # add ENV vars to "/srv/www/{appname}/shared"
 require 'chef/log'
 
-log "begin se-custom-deploy" do
+log "begin custom-deploy" do
 	level :info
-	message "se-custom-deploy: Begin Custom Recipe se-custom-deploy..."
+	message "custom-deploy: Begin Custom Recipe custom-deploy..."
 end
 
-log "se-custom-deploy app.env" do
+log "custom-deploy app.env" do
 	level :info
-	message "se-custom-deploy: cp ENV to /srv/www/startengine/shared/app.env"
+	message "custom-deploy: cp ENV to /srv/www/{appname}/shared/app.env"
 end
 
 node[:deploy].each do |app, deploy|
@@ -56,31 +56,5 @@ node[:deploy].each do |app, deploy|
 	    environment_variables deploy[:environment_variables]
 	end
 
-end
-
-log "se-custom-deploy delayed_job" do
-	level :info
-	message "se-custom-deploy: Looking for instance with hostname containing '-background'..."
-end
-
-if node[:opsworks][:instance][:hostname].include? "-background"
-	
-	log "se-custom-deploy delayed_job instance found" do
-		level :info
-		message "se-custom-deploy: Found instance #{node[:opsworks][:instance][:hostname]}"
-	end
-
-	node[:deploy].each do |app, deploy|
-		bash 'delayed_job_restart' do
-			cwd "#{deploy[:deploy_to]}/current"
-			user 'deploy'
-			code 'source /srv/www/startengine/shared/app.env; RAILS_ENV=production bin/delayed_job restart'
-		end
-	end
-end
-
-log "end se-custom-deploy" do
-	level :info
-	message "se-custom-deploy: End Custom Recipe se-custom-deploy =D"
 end
 ```
