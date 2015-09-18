@@ -24,6 +24,10 @@
 
 * Mixins can be one's friend as well. I find they are especially useful when one has several components that all share a lot of logic but may be rendered differently or have different controlling methods. I think of them like [abstract classes](http://www.javacoffeebreak.com/faq/faq0084.html) in Java, whereas components are more like a complete object. **However:** [mixins are on the way out](https://medium.com/@dan_abramov/mixins-are-dead-long-live-higher-order-components-94a0d2f9e750)! And it makes sense: they are essentially a hybrid of the two reusable types (React components & external modules) described above.
 
+### Common Problems ###
+
+*TODO*
+
 ### Tools to use ###
 
 * Meteor
