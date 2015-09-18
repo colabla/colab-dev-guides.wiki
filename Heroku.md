@@ -1,0 +1,3 @@
+[Heroku](www.heroku.com) is an easy deployment tool to get started and makes deployment a breeze. You will relinquish a lot of control over your deployment and risk spending a lot of money in the long run, but in the short run it is really easy to deploy from the command line using your Git repository out of the gate.
+
+If you are looking for info on how to get started using Heroku the best place to start is in the [Docs](https://devcenter.heroku.com/). Focusing on NodeJS, the main takeaway is that you will want to add `node_modules` to your `.gitignore` because npm will install all of your dependencies once you have deployed; there is no need to push your node dependencies to Heroku and you will get an error if you try to.
