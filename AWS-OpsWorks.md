@@ -2,7 +2,7 @@ Related: [[Elastic Beanstalk|AWS Elastic Beanstalk]]
 
 ## What is it?
 
-Like Elastic Beanstalk, OpsWorks is an AWS tool for service-managed deployments. It's a bit more complex and has a higher learning curve, but gives you more control and specification in setting up the servers in your stack's layers. This is done by allowing you to attach Chef recipes to different _hooks_ in the server deployment life-cycle (http://docs.aws.amazon.com/opsworks/latest/userguide/workingcookbook-extend-hooks.html).
+Like Elastic Beanstalk, OpsWorks is an AWS tool for service-managed deployments. It's a bit more complex and has a higher learning curve, but gives you more control and specification in setting up the servers in your stack's layers. This is done by allowing you to attach Chef recipes to different _hooks_ in the server deployment life-cycle (http://docs.aws.amazon.com/opsworks/latest/userguide/workingcookbook-extend-hooks.html). OpsWorks also gives you an easy to use interface for setting up auto-scaling.
 
 ## Why OpsWorks over Elastic Beanstalk?
 
