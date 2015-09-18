@@ -1,0 +1,2 @@
+## External Resources
+[HTML on W3Schools](http://www.w3schools.com/html/) - very good for learning about HTML5 and has interactive examples not only for HTML5 but also for JavaScript and CSS.
