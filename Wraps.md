@@ -2,7 +2,9 @@
 
 ### Sinatra
 
-- [Sinatra and Stripe] (https://stripe.com/docs/checkout/guides/sinatra) play VERY nicely together. The back-end that processes payments on pre-orders is one file strong. I tweaked it slightly so that we have more control over what payment amount gets sent to the back-end. Similar projects of the Single-Page-App quick checkout-type can use this stack.
+- [Sinatra and Stripe] (https://stripe.com/docs/checkout/guides/sinatra) play VERY nicely together. The back-end that processes payments on pre-orders is one file strong.
+
+I tweaked the tutorial above slightly so that we have more control over what payment amount gets sent to the back-end. Similar projects of the Single-Page-App quick checkout-type can use this stack.
 - Sinatra back-end has only one route for processing payments. The rest of this app mostly uses AngularJS.
 - We are going to need to come up with a way to move all of the customers we receive through preorders into Cratejoy.
 
