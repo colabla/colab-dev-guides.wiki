@@ -81,7 +81,7 @@ module.exports = function(grunt) {
 
 www.gulpjs.com
 
-// gulpfile.js
+    // gulpfile.js
     // 'use strict';
 
     /**
