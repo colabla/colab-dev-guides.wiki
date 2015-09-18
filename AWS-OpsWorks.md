@@ -23,15 +23,15 @@ Each Layer in your stack represents an isolated component. A typical Stack can i
 
 When creating a Layer, OpsWorks provides you with some easy-to-use presets (Ruby, Node, PHP, Redis, etc.). You can also choose a custom Layer, which is blank upon creation. What the presets offer you is a collection of Chef recipes set to the appropriate deploy hooks and operating system packages that create a fully functioning environment based on your selection.
 
-*Example:* Creating a new Layer and selecting Ruby on Rails App Server as the type sets up Chef recipes to ensure Ruby is installed on the operating system, Apache2 and Passenger are booted up to run your app code, and Rails gem is downloaded, and bundle pre-deploy actions are run.
+**Example:** Creating a new Layer and selecting Ruby on Rails App Server as the type sets up Chef recipes to ensure Ruby is installed on the operating system, Apache2 and Passenger are booted up to run your app code, and Rails gem is downloaded, and bundle pre-deploy actions are run.
 
 You can also easily add software not in the normal RoR Chef setup via DEB or RPM linux package managers. All you need to do is add the package name under OS Packages in the Layer settings.
 
-*Example:* Adding "nodejs" and "imagemagick" into OS Packages will automatically find and install the packages at the root level. Easy peasy!
+**Example:** Adding "nodejs" and "imagemagick" into OS Packages will automatically find and install the packages at the root level. Easy peasy!
 
 Even if there isn't a magic DEB package out there, you can use/write custom Chef recipes, which communicate with your instances directly and can be used for specifying configuration or downloading dependencies.
 
-Example, the following Chef recipe is run on "Deploy" for a RoR app and exposes OpsWorks Layer environment variables to an accessible location in the app code and runs a background worker daemon on identified instance names:
+**Example**, the following Chef recipe is run on "Deploy" for a RoR app and exposes OpsWorks Layer environment variables to an accessible location in the app code and runs a background worker daemon on identified instance names:
 
 ```ruby
 # add ENV vars to "/srv/www/{appname}/shared"
