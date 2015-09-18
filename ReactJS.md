@@ -10,11 +10,11 @@
 
 ### My experience ###
 
-* My experience with ReactJS has solely been in the context of using the React package for Meteor (link), which combines the two frameworks by replacing the need to use Meteor's Blaze templating language in favor of React and JSX(link).
+* My experience with ReactJS has solely been in the context of using the React package for [Meteor](https://www.meteor.com/), which combines the two frameworks by replacing the need to use Meteor's Blaze templating language in favor of React and [JSX](https://facebook.github.io/jsx/).
 
 ### General guidelines & tips ###
 
-* React is a purely front-end solution! This means it is not a full-stack solution, and one should be using it with another framework. At Colab, we have used it paired with Meteor (link), and have another project in the works built on top of Node.js. Apparently Ruby on Rails can pair with it, but I don't know why you would ever willingly choose to do things that way.
+* React is a purely front-end solution! This means it is not a full-stack solution, and one should be using it with another framework. At Colab, [we have used it paired with Meteor](https://github.com/colabla/mooch/blob/gwitwer/README.md), and have another project in the works built on top of Node.js. Apparently Ruby on Rails can pair with it, but I don't know why you would ever willingly choose to do things that way.
 
 * One of the integral ideas to React is that it uses a ["Virtual DOM"](https://facebook.github.io/react/docs/glossary.html), a feature that is constantly keeping track of the state of one's app, and changing rendered content as required *without* the inconvenience of page reloads. This means that most of the time, JQuery is **not** going to be your friend! To me, it just smells bad: in React, one is working with the Virtual DOM, so it is best to operate within those constraints (whenever possible!) and avoid using JQuery (which works on the actual DOM) if a feature of React could work instead.
 
