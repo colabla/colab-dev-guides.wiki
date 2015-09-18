@@ -10,7 +10,7 @@ Selectors are a way for you to specify a target element (or elements) to apply y
 ### Option 1:
 - With latest version of Google Chrome, open Chrome developer tools (right click on the page --> Inspect Element)
 - You should see a small icon in top-left corner that looks like a phone (next to magnifying glass). Click it.
-- Your browser window should change and you can select a device to "spoof". Refresh the page for optimal results.
+- Your browser window should change and you can select a device to "spoof" (iPhone, iPad, Samsung Galaxy S4, etc). Refresh the page for optimal results.
 - Edit your SCSS/CSS
 
 ### Option 2:
