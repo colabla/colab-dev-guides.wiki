@@ -1,3 +1,5 @@
+# NodeJS Testing with Mocha
+
 ## Examples of Mocha Unit tests
 
 (unit tests ... for our models)
@@ -54,11 +56,38 @@ With unit tests, I like to write at least one test that checks if a model (such 
     });
 
 
-## Examples of Routes that intercept HTTP Requests
+## Examples of Mocha Testing Routes that intercept HTTP Requests
 
 We can also test routes in our app. Usually these routes will initiate a controller action that does something to the instances of the models in our app. Sometimes these routes will do this, and/or, they will make an http call to a website outside of our app. Perhaps we want to GET all of the photos in our Instagram feed. Or POST a Tweet. We can test routes in our app like this (that help us post a tweet) by intercepting the HTTP request; we don't want to POST a tweet every time we test this feature. But, we can start the test by saying that if later in the test we make an http call to a specified Twitter API endpoint, we should intercept the call (not post a tweet) and spoof the response (assume that the response will look something like the response that we can see in the Twitter API Documentation).
 
-To continue later this week...
+## AngularJS Testing with Jasmine & Karma
+
+Jasmine is the testing framework. Karma is the test runner that allows you to test your JavaScript code without a browser. Jasmine can be used to test plain JavaScript as well as Angular and probably many other front-end frameworks.
+
+The easiest place in my opinion to get started with testing your Angular app is in your Angular controllers. You can test that certain values on the controller scope (or as it likes to call itself, $scope) are initialized and/or have a specific default value. Check the following example code:
+
+    // home.client.controller.tests.js
+    (function() {
+      describe('HomeController', function() {
+        var scope, HomeController, $state;
+        beforeEach(module(ApplicationConfiguration.applicationModuleName));
+        beforeEach(inject(function ($controller, $rootScope, _$state_) {
+          scope = $rootScope.$new();
+          $state = _$state_;
+          
+          HomeController = $controller('HomeController', {
+            $scope: scope
+          });
+        }));
+        
+        it('should default number of clicks in the blue box to zero', function() {
+          expect(scope.blueBoxClicks).toEqual(0);
+        })
+      })
+    })
+
+You can write a ton of tests like the blue box test above to check if $scope variables are initialized (.toBeDefined()), defaulting appropriately (.toEqual(0)), and so forth.
+
 
 ## External Resources
 
