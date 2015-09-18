@@ -86,9 +86,9 @@ The easiest place in my opinion to get started with testing your Angular app is 
         
         it('should default number of clicks in the blue box to zero', function() {
           expect(scope.blueBoxClicks).toEqual(0);
-        })
-      })
-    })
+        });
+      });
+    })();
 
 You can write a ton of tests like the blue box test above to check if $scope variables are initialized (.toBeDefined()), defaulting appropriately (.toEqual(0)), and so forth.
 
