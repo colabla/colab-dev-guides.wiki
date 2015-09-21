@@ -90,6 +90,8 @@ Now that I've spammed your console, you should hopefully notice slight fluctuati
 
 ### Style Guides, Best Practices, Misc.
 
+[JS Prototyping](http://sporto.github.io/blog/2013/02/22/a-plain-english-guide-to-javascript-prototypes/) - Nice explanation of OOP in JavaScript and the move to function constructors and Object.prototype
+
 [ES6](https://babeljs.io/docs/learn-es2015/) - ES6 (or ES2015) is the newest accepted version of JavaScript. This page details out the key changes and additions that we should get comfortable with. Babel is also a transpiler that takes ES6 code you write and convert it to ES5 code for use (ES6 is not yet widely supported by all browsers).
 
 [Ponyfoo](http://ponyfoo.com/) - An excellent in depth blog of JavaScript technical details. *Highly recommended*
