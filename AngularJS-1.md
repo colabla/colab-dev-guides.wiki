@@ -11,7 +11,7 @@ AngularJS is a JavaScript framework. It is maintained by Google (compare this to
 - http://briantford.com/blog/angular-socket-io
 - https://github.com/angular-ui/ui-router
 - https://github.com/danialfarid/ng-file-upload
-- http://angular-ui.github.io/bootstrap/
+- http://angular-ui.github.io/bootstrap/ - Bootstrap normally requires JQuery but if you are using Angular Bootstrap (for an Angular project) you can circumvent the JQuery requirement
 
 ## Helpful Links
 - https://github.com/toddmotto/angularjs-styleguide
