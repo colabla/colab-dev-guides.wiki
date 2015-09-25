@@ -38,7 +38,7 @@ ul li:nth-child(3n) {
 State based selectors can come in very handy as well for creating some very basic transitions and animations. Often, people will use JavaScript and create event listeners for hover events over an element, only to change the color of the element or modify something that could be handled via CSS. There are a lot of myths out there about CSS vs. JavaScript animations, and I'll try to dispel some of them for you:
 * CSS is not a clear winner, and can be very tedious to use for complex chained sequences of animations
 * CSS is great for simple things like changes based on hovering or focusing, or 3d transforms because they are simple to type with your styles and creates a separation of concerns between your JavaScript and your styling
-* The reason a lot of people hate on JavaScript is because of the ease of use jQuery's animate library brought to developers, at the huge cost of performance (there are now some really great, efficient and easy to use JS animation libraries out there such as GSAP and VelocityJS)
+* The reason a lot of people hate on JavaScript animations as slow or clunky is because of the heavy use of jQuery's animate library, and the deal with jQuery is ease of use at the huge cost of performance (there are now some really great, efficient, and easy to use JS animation libraries out there such as GSAP and VelocityJS)
 
 My suggestion: use CSS animations for the simple stuff that you're going to be putting in every project (link color transitions on hover, pop-ups bouncing on enter, invalidated inputs shaking), and JavaScript for complex animations (different pieces which are dependent on time or completion of a chain of previous animations, logic driven animations)
 
