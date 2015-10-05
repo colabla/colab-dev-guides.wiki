@@ -170,4 +170,7 @@ angular.module('wrapApp.contacts', ['ngRoute', 'firebase'])
 
 ```
 
-##Part 2 (Adding in Stripe api tutorial plus Adam's Sinatra code) ...
+##Part 2 (Adding in Stripe api tutorial plus Adam's Sinatra code) 
+
+###Set up the Stripe API
+1. Add Stripe's javascript library for interacting with the stripe API.Put this line ```<script type="text/javascript" src="https://js.stripe.com/v2/"></script>```</code> after the angular-animate and before the firebase script tags in your <code>app/index.html</code>
