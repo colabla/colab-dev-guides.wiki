@@ -174,3 +174,19 @@ angular.module('wrapApp.contacts', ['ngRoute', 'firebase'])
 
 ###Set up the Stripe API
 1. Add Stripe's javascript library for interacting with the stripe API.Put this line ```<script type="text/javascript" src="https://js.stripe.com/v2/"></script>```</code> after the angular-animate and before the firebase script tags in your <code>app/index.html</code>
+2. Initialize the library with the your stripe accounts publishable key. To access the publishable key got to the <a href="https://dashboard.stripe.com/register">stripe website and sign up</a>. When you sign up your account homepage will be in test mode for security. In top right corner of your account homepage go to your account/account settings in the account settings modal you'll see the API Keys option where your test keys are. Use the test keys until you are secure and ready to go live. In Angular initialize the Stripe library in the config block in the <code>app/app.js</code> file
+```js 
+
+angular.module('myApp').config(function($window) {
+    $window.Stripe.setPublishableKey('PUBLISHABLE_KEY');
+});
+
+```
+or in my example I am initializing the API using <a href="https://github.com/itsakap/sinatra-stars-and-stripes/blob/master/app.rb">Adam's sinatra code.</a> Which is an <code>app.rb</code> Ruby file which is located in the root outside of the app directory. To use my example to initialize the API the publishable key and secret key are stored in an environment variable locally. By running this command <code>nano ~/.bash_profile</code> in the terminal you can use the arrow key to place the publishable key and secret key at the bottom of the file. 
+```
+export PUBLISHABLE_KEY="pk_test_xxxxxxxxxxxxxxxxxx"
+export SECRET_KEY="sk_test_xxxxxxxxxxxxxxxxxxxxxxx"
+
+
+```
+then control+X to exit and y to save. Be sure to quit terminal after setting these vars. Then reopen the terminal to spin up the app. It won't honor the vars unless the terminal they were set on is quit after saving the vars.  
