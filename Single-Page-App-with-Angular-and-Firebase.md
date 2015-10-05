@@ -182,11 +182,24 @@ angular.module('myApp').config(function($window) {
 });
 
 ```
-or in my example I am initializing the API using <a href="https://github.com/itsakap/sinatra-stars-and-stripes/blob/master/app.rb">Adam's sinatra code.</a> Which is an <code>app.rb</code> Ruby file which is located in the root outside of the app directory. To use my example to initialize the API the publishable key and secret key are stored in an environment variable locally. By running this command <code>nano ~/.bash_profile</code> in the terminal you can use the arrow key to place the publishable key and secret key at the bottom of the file. 
+or in my example I am initializing the API using <a href="https://github.com/itsakap/sinatra-stars-and-        stripes/blob/master/app.rb">Adam's sinatra code.</a> Which is an <code>app.rb</code> Ruby file which is located in the root outside of the app directory. To use my example to initialize the API the publishable key and secret key are stored in an environment variable locally. By running this command <code>nano ~/.bash_profile</code> in the terminal you can use the arrow key to place the publishable key and secret key at the bottom of the file. 
 ```
 export PUBLISHABLE_KEY="pk_test_xxxxxxxxxxxxxxxxxx"
 export SECRET_KEY="sk_test_xxxxxxxxxxxxxxxxxxxxxxx"
 
 
 ```
-then control+X to exit and y to save. Be sure to quit terminal after setting these vars. Then reopen the terminal to spin up the app. It won't honor the vars unless the terminal they were set on is quit after saving the vars.  
+then control+X to exit and y to save. Be sure to quit terminal after setting these vars. Then reopen the terminal to spin up the app. It won't honor the vars unless the terminal they were set on is quit after saving the vars.
+ 
+######3. Install angular-payment module to assist with the payment process. run <code> bower install --save angular-payments</code> and add this script tag just below the stripe js library script tag ```<script type="text/javascript" src="bower_components/angular-payments/lib/angular-payments.js"></script>``` and add it as a dependency. 
+```js
+
+angular.module('wrapApp', [
+  'ngRoute',
+  'angularPayments', 
+  'ngAnimate', 
+  'firebase',
+  'wrapApp.contacts'
+]).
+
+```
