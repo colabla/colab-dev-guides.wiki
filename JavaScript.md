@@ -74,6 +74,8 @@ Basically, what's happening is that after 1000ms (1 second), the `exampleCallbac
 
 Now that I've spammed your console, you should hopefully notice slight fluctuations in the exact ms difference. If you try this on a page with a lot of effects and code being run, the discrepancies become more noticeable. You can also see much larger gaps if you change tabs while this is running (browser work is also blocking, hence you may notice on sites that ask you to wait certain time periods that the timer goes screwy if you decide to stick it to the man and browse a different tab while waiting).
 
+### Async Handling (Promises & Callbacks) ###
+
 ## External Resources
 
 ### Useful Libraries/Frameworks
