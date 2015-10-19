@@ -49,3 +49,7 @@ define('NONCE_SALT',       'SPECIAL_KEY');
 ###### 7. <strong>Installing Wordpress</strong> - go to [http://localhost:8888/](http://localhost:8888/) to begin installing wordpress. Create a title, username, password, click install and login. Congratulations. You've installed wordpress locally! 
 
 ## Part 2 uploading the theme and creating a child theme to build on top. 
+
+### References
+[http://www.wpexplorer.com/wordpress-local-to-live/](http://www.wpexplorer.com/wordpress-local-to-live/) 
+[https://www.elegantthemes.com/blog/resources/wordpress-child-theme-tutorial](https://www.elegantthemes.com/blog/resources/wordpress-child-theme-tutorial)
