@@ -203,3 +203,5 @@ angular.module('wrapApp', [
 ]).
 
 ```
+### References
+[https://www.airpair.com/javascript/integrating-stripe-into-angular-app](https://www.airpair.com/javascript/integrating-stripe-into-angular-app) 
